@@ -4,7 +4,7 @@
 /vendor/*/target
 
 # 交付目录：只跟踪脚本，EXE 与本地校验清单不入库
-/dist/*.exe
+
 /dist/SHA256.txt
 /dist/Data
 /dist/*.log
