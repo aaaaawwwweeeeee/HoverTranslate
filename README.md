@@ -44,7 +44,7 @@ MCI 播放音频 + SAPI 语音兜底，DPAPI 加密 API Key——没有第三方
 需要 Windows 10/11 x64 与 Rust 1.70+（MSVC 或 MinGW 工具链均可）：
 
 ```bat
-git clone https://github.com/<你的用户名>/HoverTranslate.git
+git clone https://github.com/aaaaawwweeeeee/HoverTranslate.git
 cd HoverTranslate
 cargo build --release
 ```
