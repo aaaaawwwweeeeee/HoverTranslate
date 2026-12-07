@@ -1,2 +1,0 @@
-1770fd58f1bbcd27354c53d8d8ff4607d4a4699e5578cbc79dc78f038bc500d6  HoverTranslate.fix21.exe
-1770fd58f1bbcd27354c53d8d8ff4607d4a4699e5578cbc79dc78f038bc500d6  HoverTranslate.exe

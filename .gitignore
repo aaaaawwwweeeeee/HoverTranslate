@@ -3,8 +3,9 @@
 /target2
 /vendor/*/target
 
-# 交付目录：只跟踪脚本与校验清单，EXE 与运行数据不入库
+# 交付目录：只跟踪脚本，EXE 与本地校验清单不入库
 /dist/*.exe
+/dist/SHA256.txt
 /dist/Data
 /dist/*.log
 
