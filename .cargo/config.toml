@@ -1,0 +1,7 @@
+[target.x86_64-pc-windows-msvc]
+# 静态链接 CRT，目标机器无需安装 VC++ 运行库
+rustflags = ["-C", "target-feature=+crt-static"]
+
+[target.x86_64-pc-windows-gnu]
+# 静态链接 libgcc / libstdc++，避免依赖 MinGW 运行时 DLL
+rustflags = ["-C", "target-feature=+crt-static"]
